@@ -1,0 +1,36 @@
+# Ignore all files with a .log extension
+*.log
+
+# Ignore a specific file named debug.log
+debug.log
+
+# Ignore the entire 'temp/' directory and its contents
+temp/
+
+# Ignore all files within the 'build/' directory and its subdirectories
+build/
+
+# Ignore a specific file within a directory
+config/credentials.json
+
+# Ignore all files ending with .tmp in any directory
+**/*.tmp
+
+# Exclude a specific file from being ignored, even if it matches a previous pattern
+!important.log
+
+# Ignore all files in the root directory named 'cache.db', but not in subdirectories
+/cache.db
+
+# Ignore all files starting with 'secret'
+secret*
+
+# Ignore IDE specific files (e.g., for VS Code)
+.vscode/
+.idea/
+
+# Ignore node modules
+node_modules/
+
+# Ignore environment variables files
+.env
